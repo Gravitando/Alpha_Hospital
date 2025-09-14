@@ -15,16 +15,28 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background-image: url(../assets/h3.jpg);
-  background-size: cover;
+  /* Removed background image and background-size properties */
   padding: 20px;
+  position: relative; /* Essential for positioning the video */
+  overflow: hidden; /* Prevents video from overflowing */
+}
+
+/* New CSS for Video Background */
+.loginpage-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* Pushes the video behind all other content */
 }
 
 /* Login Heading */
 .loginpage h2 {
   font-size: 38px;
   font-weight: 900;
-  color: white;
+  color: #01015edc;
   margin-bottom: 40px;
   text-align: center;
   text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
@@ -32,7 +44,6 @@ body {
 
 /* Login Form Container */
 .loginpage form {
-  
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -41,17 +52,19 @@ body {
   box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
   width: 100%;
   max-width: 400px;
+  display: flex;
+  flex-direction: column; /* Use flexbox for modern spacing */
 }
 
 /* Input Fields */
 .loginpage input {
   width: 100%;
   padding: 16px 20px;
-  margin-bottom: 20px;
+  margin-bottom: 20px; /* Spacing handled by CSS */
   border: 2px solid rgba(255, 255, 255, 0.2);
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.1);
-  color: white;
+  color: rgb(0, 0, 0);
   font-size: 16px;
   font-weight: 500;
   transition: all 0.3s ease;
@@ -74,10 +87,12 @@ body {
   background: rgba(255, 255, 255, 0.12);
 }
 
-/* Remove br tags */
+/* Removed br tags in JSX, so you can remove this CSS rule too */
+/*
 .loginpage br {
   display: none;
 }
+*/
 
 /* Submit Button */
 .loginpage button[type="submit"] {
@@ -121,7 +136,6 @@ body {
 /* Signup Button */
 .loginpage button:not([type="submit"]) {
   background: transparent;
-  
   color: white;
   background-color: #000051dc;
   border: 2px solid rgba(255, 255, 255, 0.735);
@@ -131,7 +145,7 @@ body {
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
-  margin-top:16px;
+  margin-top: 16px;
 }
 
 .loginpage button:not([type="submit"]):hover {

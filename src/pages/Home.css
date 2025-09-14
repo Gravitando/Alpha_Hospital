@@ -1,16 +1,10 @@
-/* ============================================
-   BLUE THEME HOME CSS - MEDICARE HOSPITAL
-   ============================================ */
-
-/* CSS Custom Properties (Variables) */
 :root {
-  /* Primary Blue Color Palette */
+  /* BLUE THEME HOME CSS Primary Blue Color Palette */
   --primary-blue: #2563eb;
   --primary-blue-light: #3b82f6;
   --primary-blue-dark: #1d4ed8;
   --primary-blue-hover: #1e40af;
 
-  /* Secondary Blue Shades */
   --blue-50: #eff6ff;
   --blue-100: #dbeafe;
   --blue-200: #bfdbfe;
@@ -53,13 +47,8 @@
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
   --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
 
-  /* Fonts */
   --font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
-
-/* ============================================
-   GLOBAL STYLES & RESET
-   ============================================ */
 
 * {
   margin: 0;
@@ -86,14 +75,10 @@ body {
 }
 
 /* ============================================
-   HERO SECTION
-   ============================================ */
-/* ============================================
    HERO1 SECTION - MEDICARE HOSPITAL
    ============================================ */
-
-   
 /* New Hero Section with Background */
+
 .newhero-section {
   position: relative;
   width: 100%;
@@ -152,7 +137,8 @@ body {
 }
 
 .newhero-title .highlight {
-  color: #38bdf8; /* light blue for emphasis */
+  color: #38bdf8;
+  /* light blue for emphasis */
 }
 
 .newhero-subtitle {
@@ -161,12 +147,12 @@ body {
   color: #f1f5f9;
 }
 
-/* Fade animation */
 @keyframes fadeInUp {
   from {
     transform: translateY(30px);
     opacity: 0;
   }
+
   to {
     transform: translateY(0);
     opacity: 1;
@@ -177,6 +163,7 @@ body {
 /* ============================================
    STATISTICS SECTION
    ============================================ */
+   
 
 .stats {
   padding: var(--section-padding);
@@ -248,7 +235,7 @@ body {
 .section-title {
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 800;
-  color:var(--blue-700);
+  color: var(--blue-700);
   margin-bottom: 1rem;
   line-height: 1.2;
 }
@@ -266,9 +253,10 @@ body {
    FEATURES SECTION
    ============================================ */
 
+/* Features Section Wrapper */
 .features {
   padding: var(--section-padding);
-  background:rgb(239, 239, 255)
+  background: rgb(239, 239, 255);
 }
 
 .features-grid {
@@ -277,14 +265,18 @@ body {
   gap: 2rem;
 }
 
+/* Feature Card */
 .feature-card {
-  background: var(--white);
-  padding: 2.5rem;
+  position: relative;            /* for overlay */
   border-radius: var(--border-radius-lg);
   text-align: center;
+  padding: 2.5rem;
   box-shadow: var(--shadow-lg);
-  transition: all 0.3s ease;
   border: 1px solid var(--gray-200);
+  transition: all 0.3s ease;
+  overflow: hidden;              /* ensure overlay stays inside */
+  background-size: cover;        /* for background images */
+  background-position: center;   /* for background images */
 }
 
 .feature-card:hover {
@@ -292,41 +284,35 @@ body {
   box-shadow: var(--shadow-xl);
 }
 
-.feature-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 4rem;
-  height: 4rem;
-  border-radius: 50%;
-  font-size: 2rem;
-  margin-bottom: 1.5rem;
+/* Overlay */
+.feature-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent dark overlay */
+  border-radius: var(--border-radius-lg);
+  z-index: 0;
 }
 
-.feature-icon-blue {
-  background: var(--blue-100);
-  color: var(--primary-blue);
+/* Text above overlay */
+.feature-card .feature-title,
+.feature-card .feature-description {
+  position: relative;
+  z-index: 1;
+  color: #fff;                   
 }
 
-.feature-icon-green {
-  background: rgba(16, 185, 129, 0.1);
-  color: var(--success-green);
-}
-
-.feature-icon-purple {
-  background: rgba(139, 92, 246, 0.1);
-  color: #8b5cf6;
-}
-
+/* Titles & Descriptions */
 .feature-title {
   font-size: 1.5rem;
   font-weight: 700;
-  color: var(--gray-900);
   margin-bottom: 1rem;
 }
 
 .feature-description {
-  color: var(--gray-600);
   line-height: 1.6;
 }
 
@@ -417,14 +403,6 @@ body {
 
 
 
-
-
-
-
-
-
-
-
 /* ============================================
    TESTIMONIALS SECTION
    ============================================ */
@@ -494,8 +472,6 @@ body {
   color: var(--gray-500);
   font-size: 0.875rem;
 }
-
-
 
 
 /* ============================================
@@ -597,7 +573,6 @@ body {
 
 
 /* About Section */
-/* About Section */
 .about-section {
   padding: 6rem 0;
   background: white;
@@ -616,7 +591,8 @@ body {
 
 .about-text .section-title {
   font-size: 2.2rem;
-  color: #1e293b; /* dark slate */
+  color: #1e293b;
+  /* dark slate */
   margin-bottom: 1.5rem;
 }
 
@@ -773,15 +749,19 @@ body {
 .mb-1 {
   margin-bottom: 0.25rem;
 }
+
 .mb-2 {
   margin-bottom: 0.5rem;
 }
+
 .mb-3 {
   margin-bottom: 0.75rem;
 }
+
 .mb-4 {
   margin-bottom: 1rem;
 }
+
 .mb-5 {
   margin-bottom: 1.25rem;
 }
@@ -789,15 +769,19 @@ body {
 .mt-1 {
   margin-top: 0.25rem;
 }
+
 .mt-2 {
   margin-top: 0.5rem;
 }
+
 .mt-3 {
   margin-top: 0.75rem;
 }
+
 .mt-4 {
   margin-top: 1rem;
 }
+
 .mt-5 {
   margin-top: 1.25rem;
 }
@@ -805,15 +789,19 @@ body {
 .p-1 {
   padding: 0.25rem;
 }
+
 .p-2 {
   padding: 0.5rem;
 }
+
 .p-3 {
   padding: 0.75rem;
 }
+
 .p-4 {
   padding: 1rem;
 }
+
 .p-5 {
   padding: 1.25rem;
 }
@@ -827,6 +815,7 @@ body {
     opacity: 0;
     transform: translateY(30px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -861,6 +850,7 @@ html {
 
 /* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
@@ -869,3 +859,126 @@ html {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+
+
+/* ============================================
+    DEPARTMENTS SECTION - ENHANCED STYLES
+   ============================================ */
+.departments-section {
+  background-image: url('/assets/subtle-hospital-bg.jpg'); 
+  background-size: cover;        /* 👈 make the image cover the entire section */
+  background-repeat: no-repeat;  /* 👈 prevents tiling */
+  background-position: center;   /* 👈 centers the image */
+
+  padding: 4rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--gray-800);
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+
+  max-width: 1200px; /* controls section width */
+  margin: 0 auto;    /* centers the section horizontally */
+}
+
+
+
+/* Remove overlay completely */
+.departments-section::before {
+  content: none; 
+}
+
+.departments-section .container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  z-index: 3;
+  width: 100%;
+  max-width: var(--container-max-width);
+}
+
+.departments-list {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 1.5rem;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-md);
+  flex-basis: 40%;
+  flex-grow: 1;
+}
+
+.departments-list h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  color: var(--blue-800);
+  text-align: center;
+}
+
+.departments-list ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.departments-list li {
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--gray-700);
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  border-radius: 2rem;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  font-size: 0.95rem;
+}
+
+.departments-list li:hover,
+.departments-list li.active {
+  background: var(--blue-300);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.department-details {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 1.5rem;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-md);
+  flex-basis: 60%;
+  flex-grow: 1;
+}
+
+.department-details h2 {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+  color: var(--blue-800);
+  text-align: center;
+}
+
+.department-details p {
+  line-height: 1.6;
+  color: var(--gray-700);
+  white-space: pre-wrap;
+  font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+  .departments-section .container {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+} /* ✅ fixed comment syntax */

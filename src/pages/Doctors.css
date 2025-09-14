@@ -257,85 +257,119 @@ body {
   box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
 }
 
+
+
+
 /* Doctors Grid */
 .doctors-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  gap: 30px;
+  grid-template-columns: repeat(1, 1fr); /* Mobile-first */
+  gap: 24px;
+  padding: 20px;
 }
 
 /* Doctor Card */
 .doctor-card {
   background: #fff;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
   overflow: hidden;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
 }
 
 .doctor-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
 }
 
 /* Doctor Image */
 .doctor-image-container {
   width: 100%;
-  height: 200px;
+  height: 250px;  /* adjust height */
+  background: #f9f9f9; /* neutral background for gaps */
+  display: flex;
+  justify-content: center;
+  align-items: center;
   overflow: hidden;
 }
 
 .doctor-photo {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.3s ease;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* keeps full image visible */
 }
 
+
 .doctor-card:hover .doctor-photo {
-  transform: scale(1.05);
+  transform: scale(1.08);
 }
 
 /* Doctor Info */
 .doctor-info {
-  padding: 20px;
+  padding: 18px;
   text-align: center;
+  flex-grow: 1;
 }
 
 .doctor-name {
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin-bottom: 5px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 6px;
 }
 
-.doctor-specialty,
-.doctor-subspecialty,
+.doctor-specialty {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #0066cc; /* Accent color for specialties */
+  margin-bottom: 4px;
+}
+
+.doctor-subspecialty {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.doctor-experience {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 12px;
+}
+
 .doctor-fee {
-  color: #555;
-  margin: 5px 0;
-  font-size: 0.95rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #007bff;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
+/* Responsive Grid */
+@media (min-width: 640px) {
   .doctors-grid {
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  }
-
-  .doctor-image-container {
-    height: 180px;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 480px) {
-  .doctor-image-container {
-    height: 150px;
-  }
-
-  .page-title {
-    font-size: 2rem;
+@media (min-width: 768px) {
+  .doctors-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
+
+@media (min-width: 1024px) {
+  .doctors-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1440px) {
+  .doctors-grid {
+    grid-template-columns: repeat(5, 1fr); /* Large desktops */
+  }
+}
+
 
 /* ============================================================================================= */
 /* Why Choose Section */

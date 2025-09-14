@@ -18,14 +18,16 @@ const About = () => {
     { year: "2024", event: "AI Integration Program", description: "Implemented AI-powered diagnostics and treatment planning" },
   ]
 
+
+
+
   const leadership = [
     {
       name: "Dr. Robert Anderson",
       role: "Chief Executive Officer",
       specialization: "Healthcare Administration",
       experience: "25+ years",
-      image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&h=300&fit=crop&crop=face",
-      description: "Visionary leader with extensive experience in healthcare management and strategic planning. Led the hospital's transformation into a leading medical institution.",
+      image: "https://media.istockphoto.com/id/1434687410/photo/portrait-of-happy-and-successful-african-american-doctor-man-working-inside-office-clinic.jpg?s=612x612&w=0&k=20&c=kKvUmzkotN3FrWTGgS3ar2mm4SLwlV3cbiNC-Bp12YI=",
       education: "MBA Healthcare Management, Harvard Business School",
       achievements: ["Healthcare Leadership Award 2023", "Digital Innovation Pioneer", "Community Service Excellence"]
     },
@@ -34,8 +36,7 @@ const About = () => {
       role: "Chief Medical Officer",
       specialization: "Cardiology",
       experience: "20+ years",
-      image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&h=300&fit=crop&crop=face",
-      description: "Leading cardiovascular surgeon with expertise in minimally invasive procedures. Oversees all medical operations and quality standards.",
+      image: "https://media.istockphoto.com/id/2148438404/photo/confident-male-doctor-smiling-with-tablet-in-hospital.jpg?s=612x612&w=0&k=20&c=3XEdXQUIrWSCM5xHp7XjHjDSi93DegRBCegNUdffG6M=",
       education: "MD from Harvard Medical School, Fellowship at Mayo Clinic",
       achievements: ["Best Cardiologist 2023", "Published 50+ Research Papers", "Medical Excellence Award"]
     },
@@ -44,8 +45,7 @@ const About = () => {
       role: "Director of Emergency Medicine",
       specialization: "Emergency Medicine",
       experience: "15+ years",
-      image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=300&h=300&fit=crop&crop=face",
-      description: "Expert in trauma care and emergency medical services. Leads our 24/7 emergency department with exceptional patient outcomes.",
+      image: "https://media.istockphoto.com/id/912135044/photo/he-is-king-of-the-hospital.jpg?s=612x612&w=0&k=20&c=O61STaSAYe_UTBCOAKEctV-bYi5kXHyp2EzAj8eLatc=",
       education: "MD from Johns Hopkins University, Emergency Medicine Residency",
       achievements: ["Trauma Care Excellence", "Emergency Response Innovation", "Life Saving Awards"]
     },
@@ -54,8 +54,7 @@ const About = () => {
       role: "Head of Pediatrics",
       specialization: "Pediatric Medicine",
       experience: "18+ years",
-      image: "https://images.unsplash.com/photo-1594824475317-29bb4b8b2b99?w=300&h=300&fit=crop&crop=face",
-      description: "Renowned pediatrician specializing in children's health and development. Known for her compassionate approach with young patients.",
+      image: "https://media.istockphoto.com/id/1752647149/photo/portrait-of-a-young-muslim-male-doctor-standing-in-a-white-coat-near-a-clinic-on-the-street.jpg?s=612x612&w=0&k=20&c=fDCft4uAeuMkg1XCG2xcPSaBRInNVb9I-EX3vQ0FWow=",
       education: "MD from Stanford Medical School, Pediatric Fellowship",
       achievements: ["Pediatric Excellence Award", "Children's Health Advocate", "Research Innovation"]
     },
@@ -64,8 +63,7 @@ const About = () => {
       role: "Chief Financial Officer",
       specialization: "Healthcare Finance",
       experience: "22+ years",
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face",
-      description: "Financial strategist ensuring sustainable growth while maintaining affordable healthcare access for all patients.",
+      image: "https://media.istockphoto.com/id/1283313726/photo/handsome-friendly-young-doctor-on-hospital-corridor-looking-at-camera-smiling.jpg?s=612x612&w=0&k=20&c=spOf0Glwq9OVhZs2PEwhvwxMxTeSvXjTYXci7He4rAI=",
       education: "CPA, MBA Finance from Wharton School",
       achievements: ["Financial Excellence Award", "Cost Management Innovation", "Healthcare Affordability Champion"]
     },
@@ -74,12 +72,12 @@ const About = () => {
       role: "Director of Nursing",
       specialization: "Nursing Administration",
       experience: "16+ years",
-      image: "https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=300&h=300&fit=crop&crop=face",
-      description: "Dedicated nursing leader ensuring the highest standards of patient care and nursing excellence throughout the hospital.",
+      image: "https://media.istockphoto.com/id/1396649718/photo/young-male-doctor-with-a-tablet-smiling-in-a-hospital-hall.jpg?s=612x612&w=0&k=20&c=n_zlfim2wSz3bRhgk8yZMyzXC96NejLglOdudnSb6R4=",
       education: "MSN Nursing Administration, BSN from Johns Hopkins",
       achievements: ["Nursing Excellence Award", "Patient Care Innovation", "Staff Development Leader"]
     }
   ]
+  
 
   const values = [
     {
@@ -136,37 +134,37 @@ const About = () => {
       name: "Emergency Department",
       description: "24/7 emergency care with advanced trauma facilities",
       features: ["24/7 Operation", "Trauma Center Level II", "Advanced Life Support", "Helicopter Landing Pad"],
-      icon: "🚑"
+      image: "https://media.istockphoto.com/id/2148609709/photo/emergency-department.jpg?s=612x612&w=0&k=20&c=5HL8ov6nKHyzeLhM9VzJNvKn0ffI-mz6NSwPRqmRfDs="
     },
     {
       name: "Cardiac Surgery Center",
       description: "State-of-the-art cardiac care and surgery facilities",
       features: ["Robotic Surgery", "Catheterization Lab", "Cardiac ICU", "Rehabilitation Center"],
-      icon: "❤️"
+      image: "https://media.istockphoto.com/id/1405599541/photo/team-of-surgeon-doctors-are-performing-heart-surgery-operation-for-patient-from-organ-donor.jpg?s=612x612&w=0&k=20&c=L7MvYxNju0ZJ9RooLS9r79tLWMP1wokk3QBSGkS2ERg="
     },
     {
       name: "Diagnostic Imaging",
       description: "Advanced imaging technology for accurate diagnosis",
       features: ["MRI & CT Scanners", "Digital X-Ray", "Ultrasound", "Nuclear Medicine"],
-      icon: "📱"
+      image: "https://media.istockphoto.com/id/2213961238/photo/doctor-conducting-checkup-with-smiling-patient-in-medical-office.jpg?s=612x612&w=0&k=20&c=zwbQs1SsjgJBUZByfGir2KtMwz3YmhJj9yohwNTGD3E="
     },
     {
       name: "Surgical Suites",
       description: "Modern operating rooms with latest technology",
       features: ["12 Operating Rooms", "Minimally Invasive Surgery", "Robotic Surgery", "Hybrid OR"],
-      icon: "🏥"
+      image: "https://media.istockphoto.com/id/859688298/photo/team-of-surgeons-performing-surgery.jpg?s=612x612&w=0&k=20&c=O_F8l1zeFvfu51PpzGsNEhupzDPI1JmHbySr-kqpNcI="
     },
     {
       name: "Laboratory Services",
       description: "Comprehensive diagnostic and pathology services",
       features: ["24/7 Lab Services", "Molecular Diagnostics", "Pathology", "Blood Bank"],
-      icon: "🔬"
+      image: "https://media.istockphoto.com/id/2187841281/photo/portrait-of-female-specialist-soldering-a-circuit-board-in-a-technologically-advanced-company.jpg?s=612x612&w=0&k=20&c=-vEZfLAFS6yvzp8mgsPZ_LgCx5hULtrjI4-tF4d6oUc="
     },
     {
       name: "Rehabilitation Center",
       description: "Complete rehabilitation and physical therapy services",
       features: ["Physical Therapy", "Occupational Therapy", "Speech Therapy", "Cardiac Rehab"],
-      icon: "💪"
+      image: "https://media.istockphoto.com/id/1334027255/photo/elderly-people-exercising-in-the-fitness-corner-of-a-long-term-care-facility.jpg?s=612x612&w=0&k=20&c=S7-z3dvC-oOsPlIBAU6KynqLqlRSIatAW1G6o9MRtkU="
     }
   ]
 
@@ -313,6 +311,9 @@ const About = () => {
         </div>
       </section>
 
+
+
+
       {/* Timeline Section */}
       <section className="timeline-section">
         <div className="container">
@@ -337,6 +338,10 @@ const About = () => {
           </div>
         </div>
       </section>
+
+
+
+
 
       {/* Leadership Team */}
       <section className="leadership-section">
@@ -378,35 +383,53 @@ const About = () => {
         </div>
       </section>
 
+
+
+
+
       {/* Facilities Section */}
       <section className="facilities-section">
-        <div className="container">
-          <div className="section-header">
-            <h2 className="section-title">Our Facilities</h2>
-            <p className="section-description">
-              State-of-the-art medical facilities equipped with the latest technology
-            </p>
+  <div className="container">
+    <div className="section-header">
+      <h2 className="section-title">Our Facilities</h2>
+      <p className="section-description">
+        State-of-the-art medical facilities equipped with the latest technology
+      </p>
+    </div>
+
+    <div className="facilities-grid">
+      {facilities.map((facility, index) => (
+        <div key={index} className="facility-card">
+          {/* Image wrapper with fallback */}
+          <div className="facility-image">
+            <img
+              src={facility.image || "/placeholder.svg"}
+              alt={facility.name}
+              className="facility-img"
+            />
           </div>
 
-          <div className="facilities-grid">
-            {facilities.map((facility, index) => (
-              <div key={index} className="facility-card">
-                <div className="facility-icon">{facility.icon}</div>
-                <h3 className="facility-name">{facility.name}</h3>
-                <p className="facility-description">{facility.description}</p>
-                <div className="facility-features">
-                  <h4>Key Features:</h4>
-                  <ul>
-                    {facility.features.map((feature, idx) => (
-                      <li key={idx}>✓ {feature}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            ))}
+          <h3 className="facility-name">{facility.name}</h3>
+          <p className="facility-description">{facility.description}</p>
+
+          <div className="facility-features">
+            <h4>Key Features:</h4>
+            <ul>
+              {facility.features.map((feature, idx) => (
+                <li key={idx}>✓ {feature}</li>
+              ))}
+            </ul>
           </div>
         </div>
-      </section>
+      ))}
+    </div>
+  </div>
+</section>
+
+
+
+
+
 
       {/* Achievements Section */}
       <section className="achievements-section">

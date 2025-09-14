@@ -12,8 +12,8 @@ const AdminDashboard = () => {
     consultationFee: "",
     photoUrl: ""
   });
-  const [editingDoctorId, setEditingDoctorId] = useState(null);
 
+  const [editingDoctorId, setEditingDoctorId] = useState(null);
   // Fetch all doctors
   const fetchDoctors = async () => {
     try {
@@ -23,7 +23,7 @@ const AdminDashboard = () => {
       console.error("Error fetching doctors:", err);
     }
   };
-
+    //Load Doctors on Page Mount
   useEffect(() => {
     fetchDoctors();
   }, []);
@@ -37,8 +37,7 @@ const AdminDashboard = () => {
       } else {
         await axios.post("http://localhost:8080/doctor", doctorForm);
       }
-
-      // Reset form to empty strings (never null)
+          // Reset form to empty strings (never null)
       setDoctorForm({
         name: "",
         specialty: "",
@@ -83,7 +82,7 @@ const AdminDashboard = () => {
     <div className="admin-dashboard">
       <h1>Admin Dashboard</h1>
 
-      {/* Add / Edit Doctor Form */}
+    {/*UI- Add & Edit Doctor Form */}
       <section>
         <h2>{editingDoctorId ? "Update Doctor" : "Add New Doctor"}</h2>
         <form onSubmit={handleDoctorSubmit} className="course-form">
@@ -147,7 +146,7 @@ const AdminDashboard = () => {
         </form>
       </section>
 
-      {/* Doctor List */}
+      {/*UI- Doctor List */}
       <section>
         <table className="course-table">
           <thead>

@@ -9,19 +9,31 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
-.sigup {
+.signup {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
- background-image:url(../assets/h2.jpg) ;
- background-size: cover;
+  /* Removed background image and background-size */
   padding: 20px;
+  position: relative; /* Needed to position the video */
+  overflow: hidden; /* Prevents video from overflowing the container */
+}
+
+/* New CSS for Video Background */
+.signup-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* Sends the video to the back */
 }
 
 /* Signup Heading */
-.sigup h2 {
+.signup h2 {
   font-size: 38px;
   font-weight: 900;
   color: white;
@@ -31,7 +43,7 @@ body {
 }
 
 /* Signup Form Container */
-.sigup form {
+.signup form {
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -40,13 +52,16 @@ body {
   box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
   width: 100%;
   max-width: 400px;
+  display: flex; /* Using flexbox for better form layout */
+  flex-direction: column;
+  gap: 20px; /* Space between form elements */
 }
 
 /* Input Fields */
-.sigup input {
+.signup input {
   width: 100%;
   padding: 16px 20px;
-  margin-bottom: 20px;
+  /* Removed margin-bottom since gap is now used on the form */
   border: 2px solid rgba(255, 255, 255, 0.2);
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.1);
@@ -56,11 +71,11 @@ body {
   transition: all 0.3s ease;
 }
 
-.sigup input::placeholder {
+.signup input::placeholder {
   color: rgba(255, 255, 255, 0.7);
 }
 
-.sigup input:focus {
+.signup input:focus {
   outline: none;
   border-color: rgba(255, 255, 255, 0.5);
   background: rgba(255, 255, 255, 0.15);
@@ -68,18 +83,13 @@ body {
   transform: translateY(-2px);
 }
 
-.sigup input:hover {
+.signup input:hover {
   border-color: rgba(255, 255, 255, 0.3);
   background: rgba(255, 255, 255, 0.12);
 }
 
-/* Remove br tags */
-.sigup br {
-  display: none;
-}
-
 /* Submit Button */
-.sigup button[type="submit"] {
+.signup button[type="submit"] {
   width: 100%;
   padding: 16px 24px;
   background: linear-gradient(135deg, #ffd500 0%, #ffa51f 100%);
@@ -91,23 +101,23 @@ body {
   cursor: pointer;
   transition: all 0.3s ease;
   box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
-  margin-bottom: 20px;
+  /* Removed margin-bottom since gap is now used */
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
-.sigup button[type="submit"]:hover {
+.signup button[type="submit"]:hover {
   transform: translateY(-3px);
   box-shadow: 0 20px 25px rgba(0, 0, 0, 0.15);
 }
 
-.sigup button[type="submit"]:active {
+.signup button[type="submit"]:active {
   transform: translateY(-1px);
 }
 
 /* Message Text */
-.sigup p {
-  color: +white;
+.signup p {
+  color: white;
   text-align: center;
   margin: 16px 0;
   padding: 12px 16px;
@@ -118,10 +128,11 @@ body {
 }
 
 /* Login Button */
-.sigup button:not([type="submit"]) {
+.signup button:not([type="submit"]) {
   background: transparent;
   color: white;
-  border: 2px solid rgba(255, 255, 255, 0.3);
+  background-color: #000051dc;
+  border: 2px solid rgba(255, 255, 255, 0.735);
   padding: 12px 24px;
   border-radius: 12px;
   font-size: 16px;
@@ -129,10 +140,9 @@ body {
   cursor: pointer;
   transition: all 0.3s ease;
   margin-top: 16px;
-  background-color: #000051dc;
 }
 
-.sigup button:not([type="submit"]):hover {
+.signup button:not([type="submit"]):hover {
   background: rgba(255, 255, 255, 0.1);
   border-color: rgba(255, 255, 255, 0.5);
   transform: translateY(-2px);
@@ -140,11 +150,11 @@ body {
 }
 
 /* Simple Animations */
-.sigup h2 {
+.signup h2 {
   animation: fadeInDown 0.8s ease-out;
 }
 
-.sigup form {
+.signup form {
   animation: fadeInUp 0.8s ease-out 0.2s both;
 }
 
@@ -172,85 +182,85 @@ body {
 
 /* Responsive Design */
 @media (max-width: 768px) {
-  .sigup {
+  .signup {
     padding: 16px;
   }
 
-  .sigup h2 {
+  .signup h2 {
     font-size: 36px;
     margin-bottom: 32px;
   }
 
-  .sigup form {
+  .signup form {
     padding: 32px;
     max-width: 350px;
   }
 
-  .sigup input {
+  .signup input {
     padding: 14px 18px;
     font-size: 15px;
   }
 
-  .sigup button[type="submit"] {
+  .signup button[type="submit"] {
     padding: 14px 20px;
     font-size: 16px;
   }
 }
 
 @media (max-width: 480px) {
-  .sigup {
+  .signup {
     padding: 12px;
   }
 
-  .sigup h2 {
+  .signup h2 {
     font-size: 28px;
   }
 
-  .sigup form {
+  .signup form {
     padding: 24px;
     max-width: 300px;
   }
 
-  .sigup input {
+  .signup input {
     margin-bottom: 16px;
     padding: 12px 16px;
   }
 }
 
 /* Focus States for Accessibility */
-.sigup input:focus,
-.sigup button:focus {
+.signup input:focus,
+.signup button:focus {
   outline: 2px solid rgba(255, 255, 255, 0.5);
   outline-offset: 2px;
 }
 
 /* Form Hover Effect */
-.sigup form:hover {
+.signup form:hover {
   transform: translateY(-5px);
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
 }
 
 /* Success and Error Messages */
-.sigup p.success {
+.signup p.success {
   background: rgba(72, 187, 120, 0.2);
   border-color: rgba(72, 187, 120, 0.4);
   color: #68d391;
 }
 
-.sigup p.error {
+.signup p.error {
   background: rgba(245, 101, 101, 0.2);
   border-color: rgba(245, 101, 101, 0.4);
   color: #fc8181;
 }
 
 /* Button Disabled State */
-.sigup button[type="submit"]:disabled {
+.signup button[type="submit"]:disabled {
   opacity: 0.7;
   cursor: not-allowed;
   transform: none;
 }
 
-.sigup button[type="submit"]:disabled:hover {
+.signup button[type="submit"]:disabled:hover {
   transform: none;
   box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
 }
